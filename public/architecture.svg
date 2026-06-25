@@ -1,0 +1,233 @@
+<svg viewBox="0 0 1440 980" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e5e5e5" stroke-width="0.5"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ccc"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#27ae60"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3498db"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9b59b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="980" fill="#fafafa"/>
+  <rect width="1440" height="980" fill="url(#grid)"/>
+
+  <text x="40" y="44" font-family="monospace" font-size="14" fill="#333" font-weight="bold">MERCATOADS</text>
+  <text x="150" y="44" font-family="monospace" font-size="12" fill="#888">[ EXCHANGE ARCHITECTURE v2 · ZERO-SYNC HOT PATH · DYNAMODB × VERCEL · H0 ]</text>
+
+  <!-- ════════ PUBLISHERS ════════ -->
+  <text x="155" y="105" font-family="monospace" font-size="10" fill="#666" text-anchor="middle">PUBLISHER RUNTIMES</text>
+  <text x="155" y="119" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">agent frameworks · apps · orchestrators</text>
+
+  <circle cx="80" cy="150" r="24" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="80" cy="150" r="11" fill="#27ae60"/>
+  <text x="80" y="188" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">game_agents</text>
+  <circle cx="80" cy="240" r="24" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="80" cy="240" r="11" fill="#27ae60"/>
+  <text x="80" y="278" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">social_agents</text>
+  <circle cx="80" cy="330" r="24" fill="none" stroke="#ccc" stroke-width="2"/>
+  <circle cx="80" cy="330" r="11" fill="#27ae60"/>
+  <text x="80" y="368" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">media_agents</text>
+
+  <rect x="160" y="160" width="110" height="70" fill="#fff" stroke="#27ae60" stroke-width="2"/>
+  <text x="215" y="190" font-family="monospace" font-size="11" fill="#27ae60" text-anchor="middle">mercato_sdk</text>
+  <text x="215" y="207" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">init · bid · track</text>
+
+  <g stroke="#ccc" stroke-width="1.5" fill="none">
+    <path d="M 104 150 L 156 180" marker-end="url(#arrow)"/>
+    <path d="M 106 240 L 156 196" marker-end="url(#arrow)"/>
+    <path d="M 104 330 L 156 213" marker-end="url(#arrow)"/>
+  </g>
+
+  <path d="M 272 205 L 346 196" stroke="#27ae60" stroke-width="2" fill="none" marker-end="url(#arrowGreen)"/>
+  <text x="309" y="220" font-family="monospace" font-size="8" fill="#27ae60" text-anchor="middle">POST /bid</text>
+  <path d="M 346 176 L 274 184" stroke="#27ae60" stroke-width="1.5" fill="none" opacity="0.55" stroke-dasharray="4,3" marker-end="url(#arrowGreen)"/>
+  <text x="309" y="168" font-family="monospace" font-size="8" fill="#27ae60" opacity="0.75" text-anchor="middle">AgentAd</text>
+
+  <!-- conversion postback -->
+  <path d="M 215 230 L 215 745 L 605 745 L 605 666" stroke="#27ae60" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="4,3" marker-end="url(#arrowGreen)"/>
+  <text x="330" y="738" font-family="monospace" font-size="8" fill="#27ae60" opacity="0.8" text-anchor="middle">agent acted → postback</text>
+
+  <!-- ════════ VERCEL ════════ -->
+  <rect x="330" y="120" width="380" height="640" fill="none" stroke="#3498db" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="520" y="143" font-family="monospace" font-size="10" fill="#3498db" text-anchor="middle">VERCEL — EDGE + FLUID COMPUTE</text>
+
+  <rect x="350" y="165" width="340" height="46" fill="#fff" stroke="#3498db" stroke-width="1.5"/>
+  <text x="520" y="184" font-family="monospace" font-size="10" fill="#3498db" text-anchor="middle">edge_network</text>
+  <text x="520" y="200" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">anycast · tls · region-pinned routing</text>
+
+  <path d="M 520 211 L 520 232" stroke="#ccc" stroke-width="1.5"/>
+  <polygon points="515,230 520,240 525,230" fill="#ccc"/>
+
+  <rect x="350" y="240" width="340" height="330" fill="none" stroke="#ccc" stroke-width="2"/>
+  <text x="520" y="262" font-family="monospace" font-size="10" fill="#666" text-anchor="middle">fn /api/bid — AUCTION ENGINE</text>
+  <text x="520" y="276" font-family="monospace" font-size="8" fill="#f39c12" text-anchor="middle">zero sync DB ops at steady state · server p99 &lt;10ms</text>
+
+  <rect x="370" y="290" width="300" height="44" fill="#fff" stroke="#3498db" stroke-width="1.5"/>
+  <text x="520" y="308" font-family="monospace" font-size="9.5" fill="#3498db" text-anchor="middle">campaign_index — in-memory</text>
+  <text x="520" y="324" font-family="monospace" font-size="7.5" fill="#999" text-anchor="middle">active set via sparse GSI · refreshed in background</text>
+  <line x1="520" y1="334" x2="520" y2="342" stroke="#ccc" stroke-width="1"/>
+
+  <rect x="370" y="344" width="300" height="44" fill="#fff" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="520" y="362" font-family="monospace" font-size="9.5" fill="#27ae60" text-anchor="middle">lease_wallet — in-memory budget</text>
+  <text x="520" y="378" font-family="monospace" font-size="7.5" fill="#999" text-anchor="middle">local decrement · overspend ≤ lease × instances</text>
+  <line x1="520" y1="388" x2="520" y2="396" stroke="#ccc" stroke-width="1"/>
+
+  <rect x="370" y="398" width="300" height="110" fill="#fff" stroke="#9b59b6" stroke-width="1.5"/>
+  <text x="520" y="418" font-family="monospace" font-size="9.5" fill="#9b59b6" text-anchor="middle">auction_core — pure compute</text>
+  <text x="520" y="438" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">01 classify intent → category</text>
+  <text x="520" y="456" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">02 score relevance × quality × p(conv)</text>
+  <text x="520" y="474" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">03 second-price + freq bloom</text>
+  <text x="520" y="492" font-family="monospace" font-size="8" fill="#666" text-anchor="middle">0.3ms typical · no I/O</text>
+  <line x1="520" y1="508" x2="520" y2="516" stroke="#ccc" stroke-width="1"/>
+
+  <rect x="370" y="518" width="300" height="38" fill="none" stroke="#ccc" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="520" y="541" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">waitUntil → event emit · post-response · 0ms blocking</text>
+
+  <rect x="350" y="600" width="160" height="64" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="430" y="626" font-family="monospace" font-size="10" fill="#3498db" text-anchor="middle">dashboards</text>
+  <text x="430" y="642" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">advertiser + publisher</text>
+  <text x="430" y="655" font-family="monospace" font-size="7" fill="#999" text-anchor="middle">Next.js · ISR 30s</text>
+
+  <rect x="530" y="600" width="160" height="64" fill="#fff" stroke="#ccc" stroke-width="2"/>
+  <text x="610" y="626" font-family="monospace" font-size="10" fill="#333" text-anchor="middle">fn /api/track</text>
+  <text x="610" y="642" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">conversion postback</text>
+  <text x="610" y="655" font-family="monospace" font-size="7" fill="#999" text-anchor="middle">waitUntil → events</text>
+
+  <!-- ════════ AWS ════════ -->
+  <rect x="770" y="120" width="650" height="640" fill="none" stroke="#f39c12" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="1095" y="143" font-family="monospace" font-size="10" fill="#f39c12" text-anchor="middle">AWS — region-local replica</text>
+  <text x="1095" y="161" font-family="monospace" font-size="9" fill="#333" font-weight="bold" text-anchor="middle">AMAZON DYNAMODB — TWO PLANES  [ h0 database ]</text>
+
+  <!-- exchange table -->
+  <rect x="790" y="170" width="290" height="200" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="935" y="192" font-family="monospace" font-size="10" fill="#333" font-weight="bold" text-anchor="middle">exchange — CONTROL PLANE</text>
+  <text x="935" y="206" font-family="monospace" font-size="8" fill="#f39c12" text-anchor="middle">[ single-table design ]</text>
+  <text x="805" y="228" font-family="monospace" font-size="8" fill="#666">CAMPAIGN · ADVERTISER · LEASE · PUB</text>
+  <text x="805" y="246" font-family="monospace" font-size="8" fill="#666">GSI1 sparse: INTENT#cat → active set</text>
+  <text x="805" y="264" font-family="monospace" font-size="8" fill="#666">GSI2: PUB#id → floors · config</text>
+  <text x="805" y="282" font-family="monospace" font-size="8" fill="#666">TransactWrite: wallet ⇄ escrow</text>
+  <text x="805" y="300" font-family="monospace" font-size="8" fill="#666">conditional ADD reserved/spent</text>
+  <text x="805" y="318" font-family="monospace" font-size="8" fill="#666">LEASE rows: region-scoped · TTL 10s</text>
+  <text x="805" y="336" font-family="monospace" font-size="8" fill="#999">on-demand · PITR · contributor insights</text>
+
+  <!-- events table -->
+  <rect x="1110" y="170" width="290" height="200" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="1255" y="192" font-family="monospace" font-size="10" fill="#333" font-weight="bold" text-anchor="middle">events — DATA PLANE</text>
+  <text x="1255" y="206" font-family="monospace" font-size="8" fill="#f39c12" text-anchor="middle">[ write-optimized firehose ]</text>
+  <text x="1125" y="228" font-family="monospace" font-size="8" fill="#666">PK E#region#hour#shard · N=2048</text>
+  <text x="1125" y="246" font-family="monospace" font-size="8" fill="#666">SK ts_micro#request_id</text>
+  <text x="1125" y="264" font-family="monospace" font-size="8" fill="#666">1 WCU/item → ≥1k partitions @ 1M wps</text>
+  <text x="1125" y="282" font-family="monospace" font-size="8" fill="#666">TTL 30d — ages out whole partitions</text>
+  <text x="1125" y="300" font-family="monospace" font-size="8" fill="#666">Streams NEW_IMAGE (dev)</text>
+  <text x="1125" y="318" font-family="monospace" font-size="8" fill="#666">Kinesis Data Streams CDC (scale)</text>
+  <text x="1125" y="336" font-family="monospace" font-size="8" fill="#999">hourly PK rotation · no hot partitions</text>
+
+  <!-- background sync: index pull -->
+  <path d="M 786 312 L 674 312" stroke="#3498db" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+  <text x="729" y="304" font-family="monospace" font-size="7.5" fill="#3498db" text-anchor="middle">SWR pull 3s</text>
+
+  <!-- lease refill round trip -->
+  <path d="M 672 352 L 786 352" stroke="#27ae60" stroke-width="1.5" fill="none" marker-end="url(#arrowGreen)"/>
+  <text x="729" y="345" font-family="monospace" font-size="7.5" fill="#27ae60" text-anchor="middle">lease refill</text>
+  <path d="M 786 364 L 674 364" stroke="#27ae60" stroke-width="1.5" fill="none" opacity="0.6" marker-end="url(#arrowGreen)"/>
+  <text x="729" y="378" font-family="monospace" font-size="7.5" fill="#27ae60" text-anchor="middle">1 write / ~500 bids</text>
+
+  <!-- write trunk: emitter + track → events -->
+  <path d="M 690 537 L 740 537 L 740 388 L 1180 388 L 1180 372" stroke="#ccc" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <path d="M 690 632 L 740 632 L 740 537" stroke="#ccc" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+  <text x="960" y="382" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">BatchWrite · post-response</text>
+
+  <!-- CDC arrows into bus -->
+  <path d="M 935 370 L 935 408" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+  <text x="888" y="394" font-family="monospace" font-size="7" fill="#9b59b6" text-anchor="end">lease TTL · REMOVE</text>
+  <path d="M 1255 370 L 1255 408" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+  <text x="1268" y="394" font-family="monospace" font-size="7" fill="#9b59b6">NEW_IMAGE</text>
+
+  <!-- bus -->
+  <rect x="790" y="410" width="610" height="34" fill="#fff" stroke="#9b59b6" stroke-width="2"/>
+  <text x="1095" y="431" font-family="monospace" font-size="9.5" fill="#9b59b6" text-anchor="middle">STREAMS (dev) / KINESIS DATA STREAMS (scale) — CDC BUS</text>
+
+  <!-- consumers -->
+  <path d="M 880 444 L 880 478" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+  <path d="M 1095 444 L 1095 478" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+  <path d="M 1310 444 L 1310 478" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+
+  <rect x="790" y="480" width="180" height="70" fill="#fff" stroke="#9b59b6" stroke-width="2"/>
+  <text x="880" y="504" font-family="monospace" font-size="10" fill="#9b59b6" text-anchor="middle">sweeper_fn</text>
+  <text x="880" y="520" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">expired leases →</text>
+  <text x="880" y="534" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">reclaim reserved budget</text>
+
+  <rect x="1005" y="480" width="180" height="70" fill="#fff" stroke="#9b59b6" stroke-width="2"/>
+  <text x="1095" y="504" font-family="monospace" font-size="10" fill="#9b59b6" text-anchor="middle">aggregator_fn</text>
+  <text x="1095" y="520" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">1-min tumbling rollups</text>
+  <text x="1095" y="534" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">spend · win-rate · cvr · p99</text>
+
+  <rect x="1220" y="480" width="180" height="70" fill="#fff" stroke="#9b59b6" stroke-width="2"/>
+  <text x="1310" y="504" font-family="monospace" font-size="10" fill="#9b59b6" text-anchor="middle">freq_enforcer</text>
+  <text x="1310" y="520" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">repeated-win mute ~1s</text>
+  <text x="1310" y="534" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">→ MUTE rows in exchange</text>
+
+  <!-- sweeper reclaim back to exchange -->
+  <path d="M 790 512 L 760 512 L 760 340 L 788 340" stroke="#ccc" stroke-width="1.2" fill="none" marker-end="url(#arrow)"/>
+  <text x="757" y="528" font-family="monospace" font-size="7" fill="#999" text-anchor="middle">reclaim</text>
+
+  <!-- allocator -->
+  <rect x="790" y="590" width="180" height="64" fill="#fff" stroke="#3498db" stroke-width="2"/>
+  <text x="880" y="614" font-family="monospace" font-size="10" fill="#3498db" text-anchor="middle">budget_allocator</text>
+  <text x="880" y="630" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">regional slices · per min</text>
+  <text x="880" y="643" font-family="monospace" font-size="7" fill="#999" text-anchor="middle">demand-weighted drift</text>
+
+  <rect x="1005" y="590" width="180" height="64" fill="#fff" stroke="#27ae60" stroke-width="2"/>
+  <text x="1095" y="614" font-family="monospace" font-size="10" fill="#27ae60" text-anchor="middle">analytics_rollups</text>
+  <text x="1095" y="630" font-family="monospace" font-size="8" fill="#999" text-anchor="middle">PK CAMP#id · SK WIN#min</text>
+  <text x="1095" y="643" font-family="monospace" font-size="7" fill="#999" text-anchor="middle">pre-aggregated · zero scans</text>
+
+  <path d="M 1095 550 L 1095 588" stroke="#9b59b6" stroke-width="2" fill="none" marker-end="url(#arrowPurple)"/>
+  <path d="M 1003 622 L 974 622" stroke="#3498db" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+
+  <!-- allocator → exchange -->
+  <path d="M 790 618 L 752 618 L 752 355 L 788 355" stroke="#3498db" stroke-width="1.2" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+  <text x="745" y="640" font-family="monospace" font-size="7" fill="#3498db" text-anchor="middle">rebalance/min</text>
+
+  <!-- rollups → dashboards -->
+  <path d="M 1095 654 L 1095 700 L 430 700 L 430 666" stroke="#3498db" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+  <text x="880" y="692" font-family="monospace" font-size="8" fill="#3498db" text-anchor="middle">ISR reads · pre-aggregated · no scans</text>
+
+  <!-- ════════ GLOBAL TABLES STRIP ════════ -->
+  <rect x="330" y="790" width="1090" height="90" fill="none" stroke="#f39c12" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="350" y="812" font-family="monospace" font-size="9" fill="#f39c12">DYNAMODB GLOBAL TABLES — ACTIVE-ACTIVE MULTI-REGION</text>
+
+  <rect x="350" y="826" width="170" height="38" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="435" y="849" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">us-east-1 · iad1</text>
+  <text x="540" y="850" font-family="monospace" font-size="12" fill="#999" text-anchor="middle">⇄</text>
+  <rect x="560" y="826" width="170" height="38" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="645" y="849" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">eu-central-1 · fra1</text>
+  <text x="750" y="850" font-family="monospace" font-size="12" fill="#999" text-anchor="middle">⇄</text>
+  <rect x="770" y="826" width="170" height="38" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="855" y="849" font-family="monospace" font-size="9" fill="#666" text-anchor="middle">ap-northeast-1 · hnd1</text>
+
+  <text x="975" y="836" font-family="monospace" font-size="7.5" fill="#999">campaigns replicate — read-mostly, conflict-free</text>
+  <text x="975" y="852" font-family="monospace" font-size="7.5" fill="#999">LEASE rows region-scoped by key — no cross-region write conflicts</text>
+  <text x="975" y="868" font-family="monospace" font-size="7.5" fill="#999">raw events stay regional — only rollups merge globally</text>
+
+  <!-- ════════ LEGEND + NOTE ════════ -->
+  <line x1="40" y1="915" x2="80" y2="915" stroke="#27ae60" stroke-width="2"/>
+  <text x="88" y="919" font-family="monospace" font-size="8" fill="#666">hot path (sync · in-memory)</text>
+  <line x1="280" y1="915" x2="320" y2="915" stroke="#ccc" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="328" y="919" font-family="monospace" font-size="8" fill="#666">async / post-response write</text>
+  <line x1="530" y1="915" x2="570" y2="915" stroke="#9b59b6" stroke-width="2"/>
+  <text x="578" y="919" font-family="monospace" font-size="8" fill="#666">CDC bus</text>
+  <line x1="680" y1="915" x2="720" y2="915" stroke="#3498db" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="728" y="919" font-family="monospace" font-size="8" fill="#666">background sync · reads</text>
+
+  <text x="720" y="952" font-family="monospace" font-size="10" fill="#999" text-anchor="middle">the hot path touches zero remote systems at steady state — dynamodb is source of truth, coordination (leases) and firehose (cdc) · server p99 &lt;10ms · 1 write per ~500 bids</text>
+</svg>

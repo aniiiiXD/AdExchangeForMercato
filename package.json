@@ -1,13 +1,23 @@
 {
-  "name": "mercatoads-tmp",
+  "name": "mercatoads",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "db:up": "docker start mercato-ddb 2>/dev/null || docker run -d --name mercato-ddb -p 8456:8000 amazon/dynamodb-local",
+    "db:create": "tsx --env-file=.env.local scripts/create-tables.mts",
+    "db:seed": "tsx --env-file=.env.local scripts/seed.mts",
+    "db:aggregate": "tsx --env-file=.env.local scripts/aggregate.mts",
+    "db:smoke": "tsx --env-file=.env.local scripts/smoke.mts",
+    "loadgen": "tsx --env-file=.env.local scripts/loadgen.mts",
+    "bench:auction": "tsx scripts/bench-auction.mts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "@aws-sdk/client-dynamodb": "^3.1067.0",
+    "@aws-sdk/lib-dynamodb": "^3.1067.0",
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4"
@@ -18,6 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "tailwindcss": "^4",
+    "tsx": "^4.22.4",
     "typescript": "^5"
   }
 }
